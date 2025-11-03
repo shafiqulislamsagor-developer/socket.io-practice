@@ -18,7 +18,7 @@ function App() {
       {!joined ? (
         <div className="relative bg-white/10 backdrop-blur-2xl border border-white/20 rounded-3xl shadow-2xl p-10 w-full max-w-md transition-all duration-500 hover:scale-[1.02]">
           <h2 className="text-4xl font-extrabold text-center mb-8 bg-gradient-to-r from-pink-300 via-purple-300 to-indigo-300 bg-clip-text text-transparent drop-shadow-lg">
-            💬 Join a Chat Room
+            💬 Join Chat Room
           </h2>
 
           <div className="space-y-6">
